@@ -1,4 +1,4 @@
-module go-goof
+module example.com/user/go-goof
 
 go 1.24.6
 
