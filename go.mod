@@ -7,3 +7,4 @@ require (
 	github.com/snapcore/snapd v0.0.0-20220414094232-5abb3aab6b74 // add comment
 	rsc.io/quote v1.5.2
 )
+// add comment
