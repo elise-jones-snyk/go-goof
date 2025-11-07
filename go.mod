@@ -1,5 +1,5 @@
 module example.com/user/go-goof
-
+// single line
 go 1.24.6
 
 require (
